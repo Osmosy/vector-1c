@@ -43,5 +43,6 @@ description: "1C:Enterprise skills and tools for AI agents — конфигур�
 
 - [llm-1c-training-and-mcp.md](references/llm-1c-training-and-mcp.md) — LLM и 1С: обучение, документация, MCP, бенчмарк
 - [llm-stack-1c.md](references/llm-stack-1c.md) — Стек LLM для 1С-разработки: цена/качество
+- [token-economics-1c.md](references/token-economics-1c.md) — Токен-экономика: caveman, RTK, правила, MCP-first
 - [hermes-windows-1c-mcp.md](references/hermes-windows-1c-mcp.md) — Hermes Agent + 1С на Windows: нативный режим, MCP
 - [tools-ui-1c.md](references/tools-ui-1c.md) — Инструменты 1С для управляемых форм
