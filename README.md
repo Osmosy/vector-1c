@@ -44,6 +44,18 @@ cp -r skills/* ~/.hermes/skills/
 /skill skd-compile # компиляция СКД
 ```
 
+## Стек LLM для 1С-разработки
+
+Подробности: [references/llm-stack-1c.md](references/llm-stack-1c.md)
+
+| Уровень | Модель | Назначение |
+|---------|--------|------------|
+| Архитектура | Frontier-модель (Opus-класс) | Сложная архитектура, дизайн-решения |
+| Рутина | Быстрая модель (Grok-класс) + MCP | Повседневная разработка, типовые операции |
+| Ревью | GPT-класс с автономными агентами | Code review, бэкап, оркестрация |
+
+Главный вывод: инфраструктура (MCP + [ai_rules_1c](https://github.com/Osmosy/ai_rules_1c)) вытягивает дешёвые модели на уровень топов и экономит токены. Бенчмарк: [vibecoding1c.ru/bench](https://vibecoding1c.ru/bench).
+
 ## Связанные проекты
 
 - [cc-1c-skills](https://github.com/Nikolay-Shirokov/cc-1c-skills) — оригинальный набор навыков для Claude Code (431★)

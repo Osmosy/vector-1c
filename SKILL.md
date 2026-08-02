@@ -38,3 +38,10 @@ description: "1C:Enterprise skills and tools for AI agents — конфигур�
 ## Источник
 
 Оригинальный набор: [Nikolay-Shirokov/cc-1c-skills](https://github.com/Nikolay-Shirokov/cc-1c-skills) (431★, 71 навык, 189 скриптов).
+
+## References
+
+- [llm-1c-training-and-mcp.md](references/llm-1c-training-and-mcp.md) — LLM и 1С: обучение, документация, MCP, бенчмарк
+- [llm-stack-1c.md](references/llm-stack-1c.md) — Стек LLM для 1С-разработки: цена/качество
+- [hermes-windows-1c-mcp.md](references/hermes-windows-1c-mcp.md) — Hermes Agent + 1С на Windows: нативный режим, MCP
+- [tools-ui-1c.md](references/tools-ui-1c.md) — Инструменты 1С для управляемых форм
