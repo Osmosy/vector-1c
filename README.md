@@ -1,5 +1,7 @@
 # Vector 1C
 
+[![Ecosystem: Vector](https://img.shields.io/badge/Ecosystem-Vector-blue.svg)](https://osmosy.github.io/)
+
 ![Vector 1C](assets/logo.png)
 
 **1C:Enterprise skills and tools for AI agents** — коллекция навыков для AI-агентов (Hermes Agent, Claude Code, Codex), работающих с платформой 1С:Предприятие 8.
